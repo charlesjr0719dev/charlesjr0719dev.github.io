@@ -1,0 +1,72 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>早安信</title>
+<style>:root{--paper:#f5f2e9;--ink:#1a1a18;--soft:#6b675c;--rule:#cfc9b8;--mark:#b9502f}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--paper);color:var(--ink);
+ font-family:"Songti TC","Noto Serif TC",Georgia,"PingFang TC",serif;-webkit-font-smoothing:antialiased}
+a.cue{font-size:11px;letter-spacing:.1em;color:var(--mark);text-decoration:none;
+ border:1px solid currentColor;border-radius:2px;padding:0 5px;margin:0 3px;
+ text-indent:0;display:inline-block;line-height:1.5;vertical-align:1px}
+a.cue:hover{background:var(--mark);color:var(--paper)}
+.avatar{width:40px;height:40px;border-radius:50%;flex:none;background:#e7e1d0;
+ border:1px solid var(--rule);display:flex;align-items:center;justify-content:center;
+ font-size:17px;color:var(--soft)}
+
+.page{max-width:1000px;margin:0 auto;padding:46px 34px 90px}
+.sheet{display:grid;grid-template-columns:34fr 62fr;gap:46px;align-items:start}
+figure.plate{margin:0;position:sticky;top:34px}
+figure.plate img{display:block;width:100%;border:1px solid var(--rule)}
+figure.plate figcaption{font-size:11.5px;letter-spacing:.16em;color:var(--soft);
+ text-align:center;margin-top:10px}
+.letter{font-size:17px;line-height:1.95}
+.initial{float:left;width:86px;height:86px;margin:2px 18px 6px 0;overflow:hidden;
+ display:flex;align-items:center;justify-content:center;
+ font-size:44px;line-height:1;background:#efe9d8;
+ border:1px solid var(--ink);
+ box-shadow:inset 0 0 0 3px var(--paper),inset 0 0 0 4px var(--ink)}
+.initial img{width:100%;height:100%;object-fit:cover;display:block}
+.who{font-size:17px;letter-spacing:.14em;padding-bottom:9px;margin-bottom:16px;
+ border-bottom:1px solid var(--rule)}
+.who .date{float:right;font-size:12px;letter-spacing:.2em;color:var(--soft);
+ padding-top:5px}
+.letter p{margin-bottom:1.05em;text-align:justify}
+.letter p.sign{text-align:right;font-size:19px;letter-spacing:.3em;margin-top:26px}
+@media(max-width:760px){.page{padding:24px 18px 64px}
+ .sheet{grid-template-columns:1fr;gap:20px}
+ figure.plate{position:static}
+ figure.plate img{width:auto;max-width:100%;max-height:40vh;margin:0 auto}
+ figure.plate figcaption{margin-top:8px}
+ .letter{font-size:16.5px}
+ .initial{width:70px;height:70px;font-size:36px;margin:2px 14px 4px 0}
+ .who{font-size:16px;padding-bottom:7px;margin-bottom:14px;
+  display:flex;align-items:baseline;flex-wrap:wrap;column-gap:12px;row-gap:2px}
+ .who .date{float:none;order:2;font-size:11px;letter-spacing:.14em;padding-top:0}}
+
+#locked{max-width:460px;margin:22vh auto;padding:0 24px;
+ font-family:"Songti TC","Noto Serif TC",Georgia,serif;color:#6b675c;
+ font-size:15px;line-height:2;letter-spacing:.08em;text-align:center}</style>
+</head><body>
+<div id="locked">這封信要用信裡附的網址打開。</div>
+<div id="out"></div>
+<script>
+(async function(){
+  var data={"iv": "BZmN98boWGPxAGnm", "ct": "KMzcP1oKHupMIgEDkcftw-qbCK-3U8VZJLRB_3dEmdMUgAm8-TYPULKQF_ltOVy5LCuTsFTM1T3dVRxOwYGkE2VLVb9j2elQURvZnuQrRoUR0R2FHzEpotA2M8szEilxiP7w3eFsPkel0hZB-v2-3VUUuGaogHMefOd5HG-CubKO3Y-EZ9qY0Z-JOG2P_VYfXZSZL8F9UmU0vjwJ6eeCSx1z_QzrSX-S9ufB8Jtzpxvqkca3PYdo-ibaT7nqYh05oEE3PTexnLaPoIhFXwqY7jX3PZQFOdWBiaM950kBGCnnXvioCl_8-V88ffgXckMBaGVwosR7kI3tUNvynM9cEqfqUdhxhip9tkr1jqQk2IS5anIdhErqdV6veQTqwXaTqS6TYeGBvURlyMqoQzQkykyCRlkj3trzVTpvvSXKsDg65kffrVJkp5BKIGfMFxs0mWI0mkzgtCVQoQQWX7A0go8kTFvEpCmABKqz-cFDbzczznoN7BlaTOvQdoM267V3TmdKr0aoD1g8EriaKN0beEjIdAH2bo7KxQRHHU-No130-R4GQdV7gKW0WunsJmr9D5AUPEFUjHNQhNf-m1Du8_rvpXh-p4B0IijZRTcTjtVnu_SUuosOEuuPY0SIr5JnyvPAkXeBIMnf7Z0EQ204txkpNCej-506J7Bepn6oG-aQk-IqDZbzIM--yUNplFr2s7-oMfDzqVNjR9snogI-vR0harvfYQIjWM2aZodFohwxGQH5urj2tHvr3doQA1PyLqrznNKarxGIcuOe7YW43RrhwQONqAH_nOMsghFHqiGUCFdHIggr0wA1MY197uSMrRAztkOHilA4XhB3oY0MBDrUL0krCzwWkDeFFkC60N9ie_3EdZAP5v6mZEAS8gAWTJSJcHJJNb4a-CHjsoxYUCRC-WZVZYhQXSfPEqwH2XndtA0-vSyzJILEDBTOpa5B00LESd48qFuNoN7jXkG1P_8PhY9DNTHNmOXmkxxAeDYw89UoshQv-28iAIhAZQC3SUO3rUhtZ1ylgU1yj0LXoVUQAA7cAopD2XfTZs7EABJkul9_P8HF7hqnXvxSc7npl_U1ZGL4uWzSvLDgCZ1Ki4a-VmhpVWl0BEqBevMrorD2THaJcpHpbqCQW7eg_N5cAj-ar9BTIdIXe3kOaLligaxXnUduAMTGsiNhQKqHnm87vB6i_1zPB9zbTJ8e5qyA1vmrBrX69ucRytaJ9MyBAbj5L0tKfWkiNK4cu_3ovZl20W7gQYlLnmuRP_pJQDYFgMEZ0c8_eJ9He9RJkh80xgSCy-k6SJbzQvH2Q-eAINkloAM5ID6hZBv62O8Js8x6QiR29JuQQPYuAb9eH8Hyo_r20Ms8JT3LXOwOdOwrtMmkmZawkD-iDgS4pp3syhUbM_r09C3L2ZIvnjmxz2HanV1xPFddAfsJM4ys2WKCmj_OoVFlP8quSRpexzeGQW3JK6_l0ea9jxs_ecSuBY1ly10fnpVADb6a6Zew4QLOzXipLnptQgXvB6yf4v5tINJ-4eXucL9Bk90bGdpXk9uabGdPlPNxmot3MYxDtFWKsCLHd0ZTHr-gJbXxT41mLDS5eFGlNQLq3nFZ4jwybK-3LTrqZkxlwFjNp_jlnE7lqIq-h88yJEFMEHMEsstuAV1R9n1ZAo-mn2OR6lrXcxfnHgq0MpThIC8w-kwI0nUOqBrU4b7PB8wVN3IKbZ_mBedNuRLVlnyt5G6ObqZ7gwWYz9ezds3CAaFgNZO6BgGVltt6MkvZIXebkTZ6dBmQmdcF3iBic7-5ojq5YFPaq37OLPR_VS085KIB_McS8UEH-IrrOaUQsmNlWdFeM_buoXYrXy9QQmp8Ao1juIEwxKFexd8_4q_5HWpeMm_Q94LiOrNTP1UVRpTSV-dTokYJ8--AHw42sRLc4Eg07qmktYnt46LR794AkNipAAZd-l_jkPk1LgXNJgUEZeoMlO_9QtJP0S0hY5JuHlQhNNmPLIm1T9M4oovPWi1b_AniKAAgyMpTzd1paSQuCcw2Oc4kZrWDLrbeQB6cbvYi4Vo_VOpLyrvRNkw2YaUZLQTAI2-jpWYFoU6DyEIVdzCtdxBqxuWnDuYGPLDWdYXPXa1GM9YghwELUcDEBGCeu401akrRGiBTIN3zET8CpHlTn0MgQBonFsRIn-Gog32J2WXIdPU6_SSHQOMh-0g2SAmduUFITBzIATIpZqWklNJG8wjZ4w7PDXITLyjVwj0zSkmlEfEDDJ5l6cAD6EEsp7hBM6U-Kp-XJu9UaDIlFNHi4ONpx8TvdIf-9zkOYeKFIKyc4HCAvZANYsU0OIVZorXcxDaLi5MZQy1Bo44pOugXpsTMMpWVQda_gXvwCDzPfvI9sTJMpZwHL2tEYfxAy6_dg7SkH6--mufBQpw4S1vExKvXr9yzHj4-9ja6HdHVVgcKaqpgkL6UPiUt47_B_YkuEbp76dTjB9exTuElhIFu9DKFtXqeFujlqfKpATDSeg7H0jPkor4O_8tGyRGePyH7SV_ZgDQqTTxTFJgOdkQF5e-ZqsIgpdszVal3qbjvG9dnQIuFn5GWVk_GItbjFzQW39ClKA0BZPaH2vtdQo-yDRwumIVn2mafvGzbqob4TLDasp_tVs9UcawGrmP5xRHP5cRRsg7JehQ1IL2OqYxKZNinkIwZu2qyx2d8jgEwIzo-xJa41nHjwPmkJ5rDVsfarh5A9_ypwWDOGPEaIIhWT6BgTu33hTkNE5WM-aww0-rqfU5xiL3w8lokD6GW90KCS1s-ixkNPqDHReRHVo4LRxHAdem9z4c3ErCIsoUFrwdPNhhrgJzQNPbm-VgX1eINl4YaTf3zWawAFzAVSp39nHdGfMcCFuoIW1LXEZ2wm3EfPLe2tBFtQRBb7ZxPlwmXqZR9czOQpNHqtKKNHTBHC6iTBD5tgqnAHnzGvpx1wkL6P63t-HqSSSgL5PphPhAXRxUx3LiIERRCU50t5-CBzKfBlg8Ijwwsa6FE7gkx0w-MN371gN_X8K5V5z25bPzlnIBHFPr-6YYKO6iMYCFQp1F5HbOC8myPrDcr_Qn_8owvMPjzmqVoBiMuKCX0InQMekd-lCuYrJWFilym5Hn-uGZv07paG8ftBBazg0Y82NxjG53TsM1DDWgVPCcmnmAXF2ZycnRZ0f2jE61HKYc2T_69FqWk3b80YGGqwuZ9vRDLDgBWqWnK7haMzfc8mzxuKuPreOQIm_MzhLUv2r2BkstfdC7HpF16y-nPAbE0zhPlRW-Re5ywVfLBQRec_WUxeTPGKs775rQTYRTXZedQwi-Zv4OoQrv06SBKl6HNMuLX5vtoFIatcOs7DmO7FrLJhVaB8dsrurX6by2r9WEqkmFudotsZABtpkyo94VUVsBk5gBTDrYyUZYy570zRLTr2tjJrNBlu2pV5BWxVtKstZByxfy7FcEm4E9DrEOkAE_-uGfRQGQkulaBBJpJ55cJwJDUbD1Pk0svJgGDgRPXyAD6LO6I7mJcR87kIeIcIeymAIrXNYj5-c_spwLHJXkYN9oL2IbxyjVzoc4KtaoeVn0punC9xJr2sVP1fGgBPYx07b-kdY_CRS-P6Tt-zwCANL9BTAeh_byyeoW00j85AUKRzwe1J90LuZhc6MVsi1ACjr2KhMtRGKy9jrCQ9j5lWGvYuaBQ0wOJOM88BYDi3pbW3ba5o18_tAALuIBBGjZYySD-bzaG6xcCzBtvJfrKyAgGbhsrm6gTW-me38FgAcroU-JScGNt9QfkG1lvK_GukWtDq_SZjyTR-D_ii5asfz9EY5qIUMkMXELWmfKxEKz228cXoMW1cqouXLSQG7NtS2BkC-oeT7y2kofdK6n3mfGdUwnwGaomR130t0mYEmvWcY1f3nf8KklPINLEX2yRVUTfKdE_7g3Qv5C6g8PrvimO_uT8MyVF5GAzp_zhhU2QRZZRYOQ74bkjgSbl5NZAHjH5JGhxs9iBadyQrcfmtZc5tQFMxbgDAovPkY_puOJRBA4VFU2bTNbiOEHcGs-6vLRWJgxYYVEwqXWrtZhb9JLG4-N_rVml8MnMr1QOs6aejN9-xVqkmDf76xrLX3I254-veyMymOk8xulgKl2EZatfZ1LEIOMdgOyMtltEtrPpgV6nxeUqo9TWJPcLVjo647S3BeQuqHVzN23YJsRglQR6y5cMBbbS-CkxlnhDIVUlec5PWTNeqwy-_HF6RBTAMnB1PSouBBuciG6mDlTzEFh5Z58FwKiMkXrxsPZQff19QQfXWQQrbsV0-DpUrfYfK8DEzTt0QcMIynJfJnKhw9Muc_uJN3WBpA0tIj2YpMi-aFz6kruMawQTdaf_HOzqFMU1dsXE3mqUp4yublBtdNwVbrNxw5u9CzrlTHCfw3dW63buI2pUktTJf8IgLrR8bwHoT7SRbSjok-8ipGaa2EFwlPGhPI1dfNeopKUfT1Xr7lXj9LzvmGf7v-leKVns8hBvVe4lghqEddqQxjeSUtnPat9UFXDG476kESccAIlhegEHDO0GAXhPgRMNezdWulJ666JUBZL1Ffgy_nYIXCxo87-Pu4lWKNbuk2rtDm3rbIhBSHrFNLGp7zthe9AC48I5G6CP-mxi8wBN_nAv_2471yVi9taumAqmWax7oquj1wTNT4kPnd7yVWFCD6yt-ePWF70cLcorQhPfWHP0HBwFoh4jG8oFbk_Jb-eyOe961VOOjey2j07pZSvzHLpdaudhazCNvx3S75P5yFeSi0ruoAXsM6Sq_N7pmzTB9gbw5pDRAPKE8PAG1gyttIX0S4RH9qahlfbQmgEv45JnfJ_xd1yUBfoKOetZM6ahDtXHIGO2z0qMCymBSkEb4Hv8GGBLMz4Az0yAImJNXwz8jjsRljzIvHouB2UmPk4IyRb_04d1FuQQQwH5JFNQxx4Wz4a39cmzlwH5GodEvGeLztnZu8dUa9nLelEZac_yBUKRDy5XCXKTEXAO_IXz6IDIah1ZEWOtu_CFGlb_HZO-T6JhieRJ96o_9jrc2A"};
+  var raw=location.hash.slice(1);
+  if(!raw) return;
+  try{
+    var b=function(s){s=s.replace(/-/g,"+").replace(/_/g,"/");
+      while(s.length%4)s+="=";
+      return Uint8Array.from(atob(s),function(c){return c.charCodeAt(0)})};
+    var key=await crypto.subtle.importKey("raw",b(raw),"AES-GCM",false,["decrypt"]);
+    var plain=await crypto.subtle.decrypt({name:"AES-GCM",iv:b(data.iv)},key,b(data.ct));
+    document.getElementById("out").innerHTML=new TextDecoder().decode(plain);
+    document.getElementById("locked").remove();
+    var t=document.querySelector("#out [data-title]");
+    if(t) document.title=t.getAttribute("data-title");
+  }catch(e){
+    document.getElementById("locked").textContent="鑰匙不對，這封信打不開。";
+  }
+})();
+</script></body></html>
